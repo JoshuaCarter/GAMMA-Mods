@@ -74,6 +74,6 @@ One to one keymaps for walk, crouch, and prone.
 
 ## Free Zoom
 
-Free zoom with keybinds and optional scroll wheel. Stacks with iron ADS (capped), leaves optical scopes alone.
+Free zoom with support for scroll wheel, config options restricted for balance.
 
 - Download: https://github.com/JoshuaCarter/GAMMA-Free-Zoom/releases
