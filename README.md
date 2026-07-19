@@ -71,3 +71,9 @@ One to one keymaps for walk, crouch, and prone.
 
 - Download: https://github.com/JoshuaCarter/GAMMA-Pose-Controls/releases
 - Discord: https://discord.com/channels/912320241713958912/1525276036781048009
+
+## Free Zoom
+
+Free zoom with keybinds and optional scroll wheel. Stacks with iron ADS (capped), leaves optical scopes alone.
+
+- Download: https://github.com/JoshuaCarter/GAMMA-Free-Zoom/releases
